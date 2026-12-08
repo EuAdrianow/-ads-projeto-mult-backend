@@ -1,4 +1,3 @@
-
 package br.com.senaisp.bauru.prjCtrlFinanceiro.services;
 
 import java.util.List;
@@ -47,3 +46,4 @@ public class CategoriaService {
         return true;
     }
 }
+

@@ -1,4 +1,3 @@
-
 package br.com.senaisp.bauru.prjCtrlFinanceiro.models;
 
 import br.com.senaisp.bauru.prjCtrlFinanceiro.models.enums.Perfil;
